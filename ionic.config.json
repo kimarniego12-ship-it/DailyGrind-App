@@ -1,0 +1,7 @@
+{
+  "name": "DailyGrindApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
